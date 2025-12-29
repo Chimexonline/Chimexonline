@@ -1,4 +1,4 @@
-## Hi there 👋
+my name is Okoro Chimezie am on pi network and i do online marketing, I deal with goods and products,,,,
 
 <!--
 **Chimexonline/Chimexonline** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
